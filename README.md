@@ -1,3 +1,9 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![HTML](https://img.shields.io/badge/HTML-5-orange?logo=html5)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-3-blue?logo=css3)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Last Commit](https://img.shields.io/github/last-commit/shagul-hameed-rafiq/Portfolio-Rafiq?color=yellow)](https://github.com/shagul-hameed-rafiq/Portfolio-Rafiq/commits/main)
+
 # Rafiq - Developer Portfolio
 
 A modern, responsive portfolio website built with React and Vite.
